@@ -1,0 +1,203 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+*:focus{
+    outline: none;
+    outline: 3px solid #d5c07ba9;
+    outline-offset: 5px;
+}
+
+html{
+    /* font-size: 10px; */
+    /*   */
+    font-size: 62.5%;
+    overflow-x: hidden;
+
+    /* scroll-behavior: smooth; */
+}
+
+body{
+    font-family: 'Antic', sans-serif;
+    line-height: 1;
+    font-weight: 400;
+    color: #444;
+    overflow-x: hidden;
+
+}
+
+/* ------------------
+GENERAL REUSABLE COMPONENTS
+----------------------*/
+/* CENTERED CONTAINER */
+.container{
+    max-width: 114rem;
+    margin: 0 auto;
+    padding: 0 3.2rem;
+}
+/* GRID  */
+.grid{
+    display: grid;
+    column-gap: 4rem;
+}
+
+.grid--center-v{
+    align-items: center;
+}
+
+.grid--center-h{
+    justify-content: center;
+}
+
+.grid--2-cols{
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.grid--3-cols{
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.grid--4-cols{
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.grid--5-cols{
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.grid-big-gap{
+    gap:10rem;
+}
+
+.heading-primary,
+.heading-secondary,
+.heading-tertiary{
+    font-weight: 500;
+    color: #333;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+.heading-primary{
+    line-height: 1.05;
+    font-size: 4.8rem;
+    margin-bottom: 3.2rem;
+}
+
+.heading-secondary{
+    font-size: 3.6rem;
+    line-height: 1.2;
+    margin-bottom: 9.6rem;
+}
+
+.heading-tertiary{
+    text-transform: none;
+    font-size: 2.8rem;
+    line-height: 1.4;
+    margin-bottom: 2.4rem;
+}
+
+.heading-center{
+    text-align: center;
+}
+
+.subheading{
+    display: inline-block;
+    color:#4F3043;
+    background-color: #d5c07b;
+    padding: 0.65rem;
+    font-size: 1.4rem;
+    font-weight: 800;
+    text-transform:uppercase;
+    letter-spacing: 1.2px;
+}
+
+.span-gold{
+    color: #d5c07b;
+    font-size: 4.8rem;
+}
+
+.span-wine-color{
+    color: #4F3043;
+    font-weight: 600;
+    font-size: 4.8rem;
+}
+
+.margin-bottom-sml{
+    margin-bottom: 2.4rem !important;
+}
+
+.margin-bottom-mid-sml{
+    margin-bottom: 3.2rem !important;
+}
+
+.margin-bottom-mid{
+    margin-bottom: 4.8rem !important;
+}
+
+.center-text{
+    text-align: center;
+}
+
+.link:link, .link:visited{
+    text-decoration: none;
+    color: #4F3043;
+    padding-bottom: 2px;
+    border-bottom: 2px solid #4F3043;
+    transition: all 0.3s ease;
+}
+
+.link:hover, .link:active{
+    border-bottom: 2px solid transparent;
+}
+
+.btn,
+.btn:link, .btn:visited{
+    display: inline-block;
+    padding: 1.6rem 3.2rem;
+    background-color: #d5c07b;
+    border: 1px solid #d5c07b;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color:#444;
+    text-decoration: none;
+    
+    /* for btn only */
+    cursor: pointer;
+    /* "animation" */
+    transition: all 0.3s;
+}
+
+.btn--full,
+.btn--full:link, .btn--full:visited{
+    background-color: #d5c07b;
+    color: #444;
+}
+
+.btn--full:hover, .btn--full:active{
+    background-color: #eee6ca;
+    box-shadow: 0 0 7px rgba(0,0,0, 0.1);
+    color:#444;
+}
+
+.btn--outline:link,
+.btn--outline:visited{
+    background-color: #fff;
+    border: 1px solid #d5c07b;
+    color:#444;
+}
+
+.btn--outline:hover,
+.btn--outline:active{
+    background-color: #f3f2f2;
+    border: 1px solid #d5c07b;
+    color:#444;
+    text-decoration: none;
+}
+
+.margin-right-sm{
+    margin-right: 1.6rem !important;
+}

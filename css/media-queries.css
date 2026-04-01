@@ -1,0 +1,476 @@
+/* --------------------
+    MEDIA QUERIES
+   --------------------*/
+
+   /* --------------------
+    BELOW 1344px smaller desktop
+   --------------------*/
+@media(max-width: 84em){
+
+    .hero{
+        max-width: 114rem;
+    }
+
+    .heading-primary{
+        font-size: 4.4rem;
+    }
+    
+    .testimonials{
+        gap: 2rem;
+        padding: 0 2.4rem;
+    }
+
+}
+
+   /* --------------------
+    BELOW 1200 - Landscape Tablets
+   --------------------*/
+
+@media(max-width: 75rem){
+
+    html{
+        font-size: 50%;
+    }
+
+    .header{
+        padding: 0 2.4rem;
+    }
+    
+    .heading-secondary{
+        font-size: 3.6rem;
+    }
+    
+    .heading-tertiary{
+        font-size: 2.4rem;
+    }
+    
+    .header-nav-list{
+        gap: 3.2rem;
+    }
+
+    .header-nav{
+        margin-right: 6.4rem;
+    }
+
+    .hero{
+        gap: 4.8rem;
+    }
+
+    .testimonials{
+        max-width: 100rem;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        column-gap: 2rem;
+        padding: 0 4.8rem;
+    }
+
+    .testimonial{
+        max-width: 40rem;
+        justify-self: center;
+    }
+
+    .pricing-plan{
+        padding: 2.4rem 2.4rem;
+    }
+
+    .section-cta{
+        padding: 3.2rem 0 8.4rem;
+        margin-bottom: 3.2rem;
+    }
+
+    .grid-big-gap{
+        gap:6.4rem;
+    }
+
+}
+
+
+
+   /* --------------------
+    BELOW 928px - Tablets (portreit mode)
+   --------------------*/
+
+@media(max-width: 58rem){
+
+    html{
+        font-size: 50%;
+    }
+
+    .hero{
+        grid-template-columns: 1fr;
+        row-gap: 6.4rem;
+    }
+
+    .hero h1{
+        margin: 0 auto;
+        width: 75%;
+        margin-bottom: 3.2rem;
+    }
+
+    .hero .hero-description{
+        margin: 0 auto;
+        width: 75%;
+        margin-bottom: 2.8rem;
+    }
+
+    .hero-text-box{
+      text-align: center;
+    }
+
+    .delivered-meals{
+        margin-top: 4rem;
+        justify-content: center;
+    }
+    
+    .hero-img-box{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-img{
+        width:60%;
+    }
+
+    .features-list{
+        gap: 1.8rem;
+    }
+    
+    /* same list but smaller */
+    
+    .list{
+        justify-content: space-around;
+        width: 85%;
+        margin: 0 auto;
+        gap: 0.2rem;
+        padding: 1.2rem 2rem;
+    }
+    
+    .meal{
+        width: 80%;
+    }
+    
+    .logos img{
+        height: 2.6rem;
+    }
+    
+    .grid-gallery{
+        padding: 0 1.8rem;
+        gap: 1.8rem;
+    }
+
+    .gallery-item img{
+        filter: brightness(100%);
+    }
+
+
+    .meal:first-child{
+        justify-self: end;
+    }
+
+    .pricing-plan{
+        width: 85%;
+    }
+
+
+    .cta{
+        grid-template-columns: 2fr 1.2fr;
+    }
+
+    .cta-text-box{
+        padding: 4.8rem 6.4rem;
+    }
+
+    .cta-form{
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 3.2rem;
+    }
+
+    .footer{
+        padding: 8.4rem 0rem;
+    }
+
+    /* MOBILE */
+    .btn-mobile-nav{
+        display: block;
+    }
+
+    /* .header-nav{
+        display: none;
+    } */
+
+    .header-nav{
+        background-color: #4f3043fc;
+        position: absolute;
+        left: 0;
+        top:0;
+        width: 100%;
+        height: 25vh;
+        transform: translateY(-10rem);
+        
+        display: grid;
+        justify-content: center;
+        align-items: center;
+        transition: all 0.5s ease;
+        
+        /* HIDINH */
+        /* with display: none. don't allows any transition */
+        /* display: none; */
+        /* 1) hide it visually */
+        opacity: 0;
+        
+        /* 2) make it unaccessible to mouse and keyboard */
+        pointer-events: none;
+        
+        /* 3) Hide it from screen readers */
+        visibility: hidden;
+        
+    }
+    
+    .nav-open .header-nav{
+        opacity: 1;
+        pointer-events: auto;
+        visibility: visible;
+        
+        transform: translateY(10rem);
+    }
+    
+    .nav-open .icon-mobile-nav[name="close-sharp"]{
+        display: block;
+    }
+
+    .nav-open .icon-mobile-nav[name="menu-sharp"]{
+        display: none;
+    }
+
+    .heading-secondary{
+        margin-left: 3.2rem;
+    }
+
+    .subheading{
+        margin-left: 3.2rem;
+    }
+
+}
+
+   /* --------------------
+    BELOW 704px - Smaller Tablets
+   --------------------*/
+
+@media(max-width: 44rem){
+
+    .features-list{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2.4rem;
+        padding: 0 4.8rem;
+    }
+
+    .list{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .list-item{
+        font-size: 1.8rem;
+        text-align: center;
+        padding: 0.8rem 0.8rem;
+    }
+
+    .section-meals{
+        padding-bottom: 4.8rem;
+    }
+
+    .meal-content{
+        padding: 1.2rem 2.4rem 1.6rem 2.4rem;
+    }
+
+    .logos img{
+        height: 2.2rem;
+    }
+
+    .cta-img-box{
+        display: none;
+    }
+
+    .cta{
+        grid-template-columns: 1fr;
+        margin: 0rem 4.8rem;
+    }
+
+
+
+    .grid--footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+
+    .logo-col{
+        grid-column: span 2; /* instead two grid-column */
+        /* grid-column: 1 / 3; */
+        justify-self: center;
+    }
+
+    .adress-col{
+        /* grid-column: 3 / 5;      */
+
+    }
+
+    .nav-col{
+        justify-self: center;
+        grid-row: 1;
+        margin-bottom: 5.2rem;
+    }
+
+    .pricing-plan{
+        width: 90%;
+    }
+
+    .grid-big-gap{
+        gap: 3.6rem;
+    }
+
+    .step-img{
+        width: 50%;
+    }
+
+    .cta-text-box .heading-secondary{
+        margin-left: 0rem;
+        text-align: center;
+        font-size: 2.8rem;
+    }
+
+}
+
+
+   /* --------------------
+    BELOW 544 - phones
+   --------------------*/
+
+@media(max-width: 34rem){
+    
+    .header-nav-list{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header-nav-link:link{
+        font-size: 2.8rem;
+    }
+
+    .header-nav{
+        height: 35rem;
+    }
+
+    .grid{
+        row-gap: 4.8rem;
+    }
+
+    .grid--2-cols,
+    .grid--3-cols,
+    .grid--4-cols{
+        grid-template-columns: 1fr;
+    }
+
+    .container{
+        padding: 0 1.2rem;
+    }
+
+    .hero-text-box h1, 
+    .hero-text-box .hero-description{
+        margin: 0;
+        width: 100%;
+        margin-bottom: 2.4rem;
+    }
+    
+    
+    .hero-img{
+        width: 90%;
+    }
+    
+    .features-list{
+        grid-template-columns: 1fr;
+        /* gap: 2.4rem; */
+        /* padding: 0 4.8rem; */
+    }
+
+    .feature-icon{
+        float:left;
+        margin-right: 2.4rem;
+        
+    }
+    
+    .features-list .heading-tertiary{
+        padding: 1rem;
+    }
+    
+    .meal{
+        justify-self: center;
+    }
+    
+    .grid-gallery{
+        grid-template-columns: repeat(3, 1fr);
+        /* grid-template-rows: repeat(3, 1fr); */
+    }
+
+    .gallery-item:last-child{
+        display: none;
+    }
+
+    .pricing-plan{
+        justify-self: center;
+    }
+
+    .section-meals .container{
+        padding: 0 3rem;
+    }
+
+    .list{
+        padding: 0.8rem 1rem;
+        width: 100%;
+    }
+
+    .meal{
+        width: 100%;
+    }
+
+    /* .section-cta{
+        padding: 0rem 0 0rem;
+    } */
+
+    .logos img{
+        height: 1.2rem;
+    }
+
+    .testimonials{
+        grid-template-columns: 1fr;
+    }
+
+    .section-cta .container{
+        padding: 0rem 0 0rem;
+
+    }
+
+    .cta-text-box{
+        padding: 3.2rem 3.4rem;
+    }
+
+
+    .step-img-box:nth-child(2){
+        grid-row: 1;
+    }
+
+     .step-img-box:last-child{
+        grid-row: 5;
+    }
+
+    .section-how .grid{
+        row-gap: 1.2rem;        
+    }
+    .step-img{
+        width: 35%;
+        transform: translateY(2rem);
+    }
+
+    
+}
